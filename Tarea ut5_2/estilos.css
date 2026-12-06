@@ -1,0 +1,27 @@
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.articulo {
+  border: 1px solid gray;
+  padding: 10px;
+  text-align: center;
+}
+
+.articulo-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.articulo-nombre {
+  font-weight: bold;
+}
+
+.articulo-precio,
+.articulo-descripcion {
+  font-weight: bold;
+  font-size: 14px;
+}
